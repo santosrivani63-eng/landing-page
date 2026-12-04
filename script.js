@@ -2,25 +2,24 @@ const servicos = [
     {
         nome: "Pintura Residencial",
         descricao: "Pintura de paredes internas para renovar sua casa.",
-        imagem: "imagens/pintura residencial.jpg"
+        imagem: "imagens/Pintura residencial.jpg"
     },
     {
         nome: "Pintura Comercial",
         descricao: "Pintura de lojas, escritórios e espaços comerciais.",
-        imagem: "imagens/pintura comercial.jpg"
+        imagem: "imagens/Pintura comercial.jpg"
     },
     {
         nome: "Pintura de Fachadas",
-        descricao: "Renovação e pintura da parte externa de imóveis..",
-        imagem: "imagens/pintura fachada.jpg"
+        descricao: "Renovação e pintura da parte externa de imóveis.",
+        imagem: "imagens/Pintura fachada.jpg"
     },
     {
         nome: "Pintura de Tetos",
         descricao: "Pintura e acabamento de tetos e forros.",
-        imagem: "imagens/pintura teto.jpg"
+        imagem: "imagens/Pintura teto.jpg"
     }
 ];
-
 function criarCard(servico) {
 
     const card = document.createElement("article");
